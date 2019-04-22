@@ -16,7 +16,7 @@ In this scenario you will learn how to block containers gaining additional user 
 
 ### **`curl -LO https://github.com/katacoda/oscon2016-docker-perf-sec/raw/master/tutorial/2_Security/3_no-new-privileges/1_testnnp && chmod +x 1_testnnp`**
 
-**Build **
+**Build**
 
 ### **`docker build -f 1_Dockerfile -t new-priv-1 .`**
 
@@ -56,7 +56,7 @@ Is that the output you expected? How could you secure the user gaining root acce
 
 ## Step 3
 
-What happens when you add ### **`--security-opt=no-new-privileges`** ?
+What happens when you add **`--security-opt=no-new-privileges `**?
 
 ### **`docker run -u 1000 --security-opt=no-new-privileges new-priv-1`**
 
